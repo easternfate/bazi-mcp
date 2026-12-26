@@ -2,6 +2,8 @@
 
 [English](./README.md)
 
+[![bazi-mcp MCP server](https://glama.ai/mcp/servers/easternfate/bazi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/easternfate/bazi-mcp)
+
 来自 [Eastern Fate](https://easternfate.com/zh?utm_source=github&utm_medium=readme&utm_campaign=bazi_mcp) 的开源八字（四柱）排盘引擎和本地 MCP 服务。
 
 - **`@easternfate/bazi-core`**：排盘引擎。四柱、十神、藏干、纳音、十二长生（病、死等是阶段名称，与健康无关）、胎元、命宫、大运、流年流月流日、干支合冲刑害破，以及真太阳时（按 IANA 时区处理历史夏令时）。
@@ -80,6 +82,10 @@ calculateChart({ birthDate: "1990-05-15", birthTime: "08:30", gender: "male",
 - 只给经度不给时区，或者时区不是合法的 IANA 名称，会直接报错，不会静默排出另一张盘。时辰未知时，两个都不要求：给了 `timezone` 就按该时区当天正午的出生瞬间比较节气，日柱按民用日期；不给就按北京时间正午比较。经度不参与。
 - 时辰未知（不传 `birth_time`）：年、月、日柱按当地正午排（给了 `timezone` 按该时区正午比较节气，不给按北京时间正午），不排时柱，不排命宫。
 - 大运需要性别。没有性别时 `get_luck_pillars` 返回错误，命盘里也没有大运。
+
+## 在 Glama 上查看
+
+本服务已收录在 [Glama](https://glama.ai/mcp/servers/easternfate/bazi-mcp)。安装前可以在那里浏览工具、查看质量评分，并用 [MCP Inspector](https://glama.ai/mcp/inspector) 在线调用这些工具。
 
 ## 开发
 

@@ -2,6 +2,8 @@
 
 [中文](./README.zh.md)
 
+[![bazi-mcp MCP server](https://glama.ai/mcp/servers/easternfate/bazi-mcp/badges/score.svg)](https://glama.ai/mcp/servers/easternfate/bazi-mcp)
+
 Open-source Four Pillars (BaZi, 八字) chart calculation and a local MCP server, from [Eastern Fate](https://easternfate.com/?utm_source=github&utm_medium=readme&utm_campaign=bazi_mcp).
 
 - **`@easternfate/bazi-core`**: chart engine. Four pillars, ten-god names, hidden stems, NaYin, twelve stages (stage names such as 病 and 死 are phase labels, not statements about the person), 胎元, 命宫, luck pillars (大运), annual pillars, stem and branch interactions (合冲刑害破), and true solar time with historical daylight saving from IANA time zones.
@@ -99,6 +101,10 @@ computeTrueSolarTime({ year: 1990, month: 5, day: 15, hour: 8, minute: 30,
 - A longitude without a timezone, or an invalid IANA zone, is an error rather than a silent fall back to another chart. With an unknown hour, neither field is required: with a `timezone`, solar terms are compared at local noon in that zone and the day pillar is the civil date; without one, at noon Beijing time. `longitude` is not used.
 - Unknown hour (`birth_time` omitted): year, month and day pillars at local noon (solar terms compared at noon in the given `timezone`, or noon Beijing time without one); no hour pillar and no 命宫.
 - Luck pillars need a gender. Without one, `get_luck_pillars` returns an error and the chart has no luck pillars.
+
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/easternfate/bazi-mcp). There you can browse its tools, check its quality score, and try it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing anything.
 
 ## Development
 
