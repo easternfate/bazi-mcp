@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.easternfate/bazi-mcp",
+  "title": "Eastern Fate BaZi",
+  "description": "Local BaZi (Four Pillars) charts, luck pillars, interactions and true solar time. Data only.",
+  "websiteUrl": "https://easternfate.com/free-reading?utm_source=mcp_registry&utm_medium=listing&utm_campaign=bazi_mcp",
+  "repository": {
+    "url": "https://github.com/easternfate/bazi-mcp",
+    "source": "github",
+    "subfolder": "packages/mcp"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@easternfate/bazi-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "@easternfate/bazi-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for BaZi (Four Pillars, 八字) charts. Local calculation, structural chart data only, no network calls.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "easternfate-bazi-mcp": "./dist/index.js"
+  },
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "mcpName": "io.github.easternfate/bazi-mcp",
+  "homepage": "https://easternfate.com/free-reading?utm_source=npm&utm_medium=readme&utm_campaign=bazi_mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/easternfate/bazi-mcp.git",
+    "directory": "packages/mcp"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "bazi",
+    "four-pillars",
+    "chinese-astrology",
+    "八字",
+    "四柱推命"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@easternfate/bazi-core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.0"
+  }
+}

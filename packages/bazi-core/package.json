@@ -1,0 +1,50 @@
+{
+  "name": "@easternfate/bazi-core",
+  "version": "0.1.0",
+  "description": "Four Pillars (BaZi, 八字) chart calculation with true solar time and historical DST. Structural chart data only.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://easternfate.com/free-reading?utm_source=npm&utm_medium=readme&utm_campaign=bazi_mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/easternfate/bazi-mcp.git",
+    "directory": "packages/bazi-core"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "bazi",
+    "four-pillars",
+    "chinese-astrology",
+    "true-solar-time",
+    "八字",
+    "四柱推命"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "node --import tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "lunar-javascript": "1.7.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.0"
+  }
+}
